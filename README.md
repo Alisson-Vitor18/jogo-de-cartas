@@ -1,6 +1,8 @@
 # Jogo de Cartas
 
-Este projeto implementa um jogo de cartas (truco) utilizando a linguagem Typescript. O jogador enfrentará um bot em uma disputa de 5 rodadas, quem tiver mais vitórias vence, boa sorte!
+Este projeto consiste no desenvolvimento de um jogo de cartas **Truco**, utilizando a linguagem **TypeScript**. Nele, o jogador enfrenta um bot em uma partida composta por até 5 rodadas. O objetivo é conquistar o maior número de vitórias para vencer a partida.
+
+Prepare suas estratégias, desafie o adversário e boa sorte!
 
 ---
 
